@@ -2,4 +2,4 @@
 2:I[39756,["/karthiknath-site/_next/static/chunks/03o83~5nvcr~o.js","/karthiknath-site/_next/static/chunks/0d3shmwh5_nmn.js"],"default"]
 3:I[37457,["/karthiknath-site/_next/static/chunks/03o83~5nvcr~o.js","/karthiknath-site/_next/static/chunks/0d3shmwh5_nmn.js"],"default"]
 4:[]
-0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"cPpXEhmXi8gJr5mWznlFc"}
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"Xv-iQ0Dg_-YkShBc75p9-"}
