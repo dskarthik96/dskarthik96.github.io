@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://dskarthik96.github.io/karthiknath-site/sitemap.xml
